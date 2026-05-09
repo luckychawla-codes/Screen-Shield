@@ -1,0 +1,45 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+.shelf/
+
+# Local configuration
+local.properties
+keystore.properties
+keystore/
+*.jks
+*.keystore
+*.p12
+google-services.json
+
+# Log files
+*.log
+
+# Backup files
+*.bak
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Jetro / AI / Scratch
+.jetro/
+.agents/
+.cursor/
+projects/
+data/
+scratch/
+AGENT.md
+CLAUDE.md
+.windsurfrules
+.mcp.json

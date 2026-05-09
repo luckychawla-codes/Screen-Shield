@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Screen Shield</string>
+    <string name="admin_description">Required to block screenshots system-wide.</string>
+    <string name="setup_title">Screen Shield Setup</string>
+    <string name="setup_desc">This app will block all screenshots and screen recordings globally when enabled. The app icon will hide itself after activation.</string>
+    <string name="activate_button">Activate &amp; Hide</string>
+    <string name="privacy_active_title">Screen Shield is Active</string>
+    <string name="privacy_active_desc">All screencaptures will have black screen</string>
+</resources>
